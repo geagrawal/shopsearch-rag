@@ -1,0 +1,9 @@
+numpy
+pandas
+torch
+rank_bm25
+sentence-transformers
+fastapi
+uvicorn
+httpx
+qdrant-client

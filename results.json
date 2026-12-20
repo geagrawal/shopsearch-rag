@@ -1,0 +1,46 @@
+{
+  "retrieval": [
+    {
+      "system": "1. BM25",
+      "NDCG@10": 0.6555,
+      "P@10": 0.349,
+      "Recall@100": 0.619,
+      "ms/query": 43.1
+    },
+    {
+      "system": "2. Dense (MiniLM)",
+      "NDCG@10": 0.6751,
+      "P@10": 0.3467,
+      "Recall@100": 0.6036,
+      "ms/query": 9.3
+    },
+    {
+      "system": "3. Hybrid (RRF)",
+      "NDCG@10": 0.7166,
+      "P@10": 0.3688,
+      "Recall@100": 0.6438,
+      "ms/query": 42.2
+    },
+    {
+      "system": "4. Hybrid + reranker",
+      "NDCG@10": 0.7334,
+      "P@10": 0.3883,
+      "Recall@100": 0.6438,
+      "ms/query": 223.1
+    }
+  ],
+  "agent": {
+    "router_accuracy_rules": 0.8438,
+    "router_accuracy_llm": null,
+    "golden_cases": 32,
+    "citation_validity": 1.0,
+    "cited_relevant_share": 0.9735,
+    "cited_judged_share": 0.904,
+    "answer_sample": 50,
+    "answer_ms_p50": 201.4,
+    "answer_ms_p95": 297.2,
+    "writers": {
+      "template": 50
+    }
+  }
+}

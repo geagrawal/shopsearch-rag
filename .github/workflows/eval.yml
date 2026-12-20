@@ -1,0 +1,16 @@
+name: eval-gate
+on: [push, pull_request]
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install gate dependencies
+        run: pip install numpy pandas rank_bm25
+      - name: Download WANDS
+        run: git clone --depth 1 -q https://github.com/wayfair/WANDS.git
+      - name: Run evaluation gate
+        run: python eval_gate.py

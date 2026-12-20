@@ -1,0 +1,180 @@
+[
+  {
+    "message": "grey sectional sofa",
+    "action": "search"
+  },
+  {
+    "message": "solid wood platform bed",
+    "action": "search"
+  },
+  {
+    "message": "outdoor patio dining set for 6",
+    "action": "search"
+  },
+  {
+    "message": "kids bunk bed with stairs",
+    "action": "search"
+  },
+  {
+    "message": "blackout curtains for bedroom",
+    "action": "search"
+  },
+  {
+    "message": "standing desk with drawers",
+    "action": "search"
+  },
+  {
+    "message": "something cozy for a reading nook",
+    "action": "search"
+  },
+  {
+    "message": "couch",
+    "action": "search"
+  },
+  {
+    "message": "ottoman",
+    "action": "search"
+  },
+  {
+    "message": "bar stools",
+    "action": "search"
+  },
+  {
+    "message": "office chair with at least 4 stars",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.0
+    }
+  },
+  {
+    "message": "highly rated coffee table",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.5
+    }
+  },
+  {
+    "message": "bar stools 4.5+ stars",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.5
+    }
+  },
+  {
+    "message": "area rug with over 100 reviews",
+    "action": "filter",
+    "filters": {
+      "min_reviews": 100
+    }
+  },
+  {
+    "message": "popular bookshelf",
+    "action": "filter",
+    "filters": {
+      "min_reviews": 50
+    }
+  },
+  {
+    "message": "top rated mattress with at least 200 reviews",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.5,
+      "min_reviews": 200
+    }
+  },
+  {
+    "message": "nightstand rated 4 or higher",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.0
+    }
+  },
+  {
+    "message": "desk lamp, 4 stars and up",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.0
+    }
+  },
+  {
+    "message": "well reviewed dining chairs",
+    "action": "filter",
+    "filters": {
+      "min_reviews": 50
+    }
+  },
+  {
+    "message": "I want a dresser that people love",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.5
+    },
+    "hard": true
+  },
+  {
+    "message": "tv stand with great reviews",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.5
+    },
+    "hard": true
+  },
+  {
+    "message": "something nice",
+    "action": "clarify"
+  },
+  {
+    "message": "gift ideas",
+    "action": "clarify"
+  },
+  {
+    "message": "I need furniture",
+    "action": "clarify"
+  },
+  {
+    "message": "help me find something",
+    "action": "clarify"
+  },
+  {
+    "message": "dinosaur",
+    "action": "clarify"
+  },
+  {
+    "message": "blue",
+    "action": "clarify"
+  },
+  {
+    "message": "a present for my mom",
+    "action": "clarify",
+    "hard": true
+  },
+  {
+    "message": "decor for the living room",
+    "action": "clarify",
+    "hard": true
+  },
+  {
+    "message": "sofa under $500",
+    "action": "search",
+    "unsupported": [
+      "price"
+    ]
+  },
+  {
+    "message": "cheap bar stools with 4+ stars",
+    "action": "filter",
+    "filters": {
+      "min_rating": 4.0
+    },
+    "unsupported": [
+      "price"
+    ]
+  },
+  {
+    "message": "affordable queen bed frame",
+    "action": "search",
+    "unsupported": [
+      "price"
+    ]
+  }
+]

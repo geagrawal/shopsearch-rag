@@ -1,0 +1,22 @@
+{
+  "retrieval": {
+    "1. BM25": {
+      "NDCG@10": 0.6555,
+      "Recall@100": 0.619
+    },
+    "2. Dense (MiniLM)": {
+      "NDCG@10": 0.6751,
+      "Recall@100": 0.6036
+    },
+    "3. Hybrid (RRF)": {
+      "NDCG@10": 0.7166,
+      "Recall@100": 0.6438
+    },
+    "4. Hybrid + reranker": {
+      "NDCG@10": 0.7334,
+      "Recall@100": 0.6438
+    }
+  },
+  "router_accuracy_rules": 0.8438,
+  "citation_validity": 1.0
+}
